@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索影片 - 日韩电视剧大全</title>
+  <meta name="description" content="日韩电视剧大全搜索页，支持按片名、分类、地区、类型、年份与标签查找高清影视资源。">
+  <meta name="keywords" content="影片搜索,日韩剧,韩剧,日剧,欧美剧,国产剧,电视剧大全,高清免费视频">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="./assets/styles.css">
+  
+</head>
+<body>
+<header class="site-header">
+  <div class="site-container header-inner">
+    <a class="logo" href="./index.html" aria-label="日韩电视剧大全">
+      <span class="logo-mark">▶</span>
+      <span class="logo-text">日韩电视剧大全</span>
+    </a>
+    <nav class="desktop-nav" aria-label="主导航">
+      <a class="nav-link " href="./index.html">首页</a>
+<a class="nav-link " href="./categories.html">分类</a>
+<a class="nav-link " href="./ranking.html">热播榜</a>
+<a class="nav-link is-active" href="./search.html">搜索</a>
+    </nav>
+    <form class="header-search" action="./search.html" method="get">
+      <input type="search" name="q" placeholder="搜索片名、类型、地区" aria-label="搜索影片">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="menu-toggle" type="button" aria-label="展开导航" aria-controls="mobile-menu" aria-expanded="false">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="mobile-link " href="./index.html">首页</a>
+<a class="mobile-link " href="./categories.html">分类</a>
+<a class="mobile-link " href="./ranking.html">热播榜</a>
+<a class="mobile-link is-active" href="./search.html">搜索</a>
+    <form class="mobile-search" action="./search.html" method="get">
+      <input type="search" name="q" placeholder="搜索影片">
+      <button type="submit">搜索</button>
+    </form>
+    <div class="mobile-category-links">
+      <a href="./category-01.html">日韩热播</a><a href="./category-02.html">欧美剧集</a><a href="./category-03.html">国产佳作</a><a href="./category-04.html">爱情喜剧</a><a href="./category-05.html">悬疑犯罪</a>
+    </div>
+  </div>
+</header>
+<main>
+<section class="page-hero search-hero">
+  <div class="site-container">
+    <nav class="breadcrumb"><a href="./index.html">首页</a><span>›</span><span>搜索</span></nav>
+    <div class="eyebrow">搜索与筛选</div>
+    <h1>影片搜索</h1>
+    <p>输入片名、标签、地区、类型或年份，快速浏览相关影视内容。</p>
+    <form class="search-page-form" id="search-page-form" action="./search.html" method="get">
+      <input type="search" id="search-input" name="q" placeholder="搜索片名、类型、地区、年份">
+      <select id="filter-category" aria-label="分类筛选">
+        <option value="">全部分类</option>
+        <option value="日韩热播">日韩热播</option><option value="欧美剧集">欧美剧集</option><option value="国产佳作">国产佳作</option><option value="爱情喜剧">爱情喜剧</option><option value="悬疑犯罪">悬疑犯罪</option><option value="动作冒险">动作冒险</option><option value="科幻奇幻">科幻奇幻</option><option value="动画纪录">动画纪录</option><option value="高分片库">高分片库</option><option value="新片精选">新片精选</option>
+      </select>
+      <select id="filter-type" aria-label="类型筛选">
+        <option value="">全部类型</option>
+        <option value="电影">电影</option>
+        <option value="剧集">剧集</option>
+        <option value="电视剧">电视剧</option>
+        <option value="动画">动画</option>
+        <option value="纪录">纪录</option>
+        <option value="综艺">综艺</option>
+      </select>
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</section>
+<section class="site-container content-section">
+  <div class="section-heading">
+    <div>
+      <h2 id="search-title">推荐浏览</h2>
+      <p id="search-note">可通过关键词和筛选项定位片库内容</p>
+    </div>
+  </div>
+  <div class="movie-grid" id="search-results"><article class="movie-card">
+  <a class="poster-link" href="./movie-254.html" aria-label="未来城市 / 叛逆智慧">
+    <img class="poster" src="./104.jpg" alt="未来城市 / 叛逆智慧" loading="lazy">
+    <span class="poster-badge">2030</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国大陆 · 电视剧</div>
+    <h3><a href="./movie-254.html">未来城市 / 叛逆智慧</a></h3>
+    <p>在全员佩戴情绪抑制器的未来，两个能感受情绪的“叛逆者”决定摧毁系统。</p>
+    <div class="tag-row"><span>科幻</span><span>悬疑</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-604.html" aria-label="硫磺岛的英雄们">
+    <img class="poster" src="./4.jpg" alt="硫磺岛的英雄们" loading="lazy">
+    <span class="poster-badge">2029</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">日本 / 美国 · 电影</div>
+    <h3><a href="./movie-604.html">硫磺岛的英雄们</a></h3>
+    <p>不同于《父辈的旗帜》与《硫磺岛的来信》，本片聚焦于战后被授予荣誉却内心充满创伤的普通士兵，他们如何背负“英雄”之名度过余生。</p>
+    <div class="tag-row"><span>历史</span><span>战争</span><span>剧情</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-737.html" aria-label="极限特工:终极回归">
+    <img class="poster" src="./137.jpg" alt="极限特工:终极回归" loading="lazy">
+    <span class="poster-badge">2029</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">美国 · 电影</div>
+    <h3><a href="./movie-737.html">极限特工:终极回归</a></h3>
+    <p>当一支AI无人机军队失控，退休的极限特工必须召集一群玩跑酷、冲浪和翼装飞行的新血，完成最后一次自杀式任务。</p>
+    <div class="tag-row"><span>动作</span><span>冒险</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-47.html" aria-label="007之黄金眼">
+    <img class="poster" src="./47.jpg" alt="007之黄金眼" loading="lazy">
+    <span class="poster-badge">2028</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">英国 · 电影</div>
+    <h3><a href="./movie-47.html">007之黄金眼</a></h3>
+    <p>新版007的任务不是杀人，而是阻止有人用区块链摧毁全球黄金储备。</p>
+    <div class="tag-row"><span>动作</span><span>惊悚</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-327.html" aria-label="群蛇出洞">
+    <img class="poster" src="./27.jpg" alt="群蛇出洞" loading="lazy">
+    <span class="poster-badge">2028</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">美国 · 电影</div>
+    <h3><a href="./movie-327.html">群蛇出洞</a></h3>
+    <p>一场地震激活了地下休眠千万年的蛇类大本营，整个城市地铁系统瞬间沦为蛇窟。</p>
+    <div class="tag-row"><span>灾难</span><span>惊悚</span><span>冒险</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-584.html" aria-label="北极世界末日">
+    <img class="poster" src="./134.jpg" alt="北极世界末日" loading="lazy">
+    <span class="poster-badge">2028</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">俄罗斯 / 挪威 · 电影</div>
+    <h3><a href="./movie-584.html">北极世界末日</a></h3>
+    <p>北极永久冻土融化，释放出300万年前的史前病毒，人类最后堡垒是破冰船“北极星号”。</p>
+    <div class="tag-row"><span>科幻</span><span>灾难</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-720.html" aria-label="金银死">
+    <img class="poster" src="./120.jpg" alt="金银死" loading="lazy">
+    <span class="poster-badge">2028</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国香港 · 电影</div>
+    <h3><a href="./movie-720.html">金银死</a></h3>
+    <p>两拨笨贼在同一家金店火并，却发现抢到的金条全是巧克力，真正的黄金藏在殡仪馆。</p>
+    <div class="tag-row"><span>犯罪</span><span>动作</span><span>黑色幽默</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-773.html" aria-label="变脸英雄">
+    <img class="poster" src="./23.jpg" alt="变脸英雄" loading="lazy">
+    <span class="poster-badge">2028</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国大陆 · 电影</div>
+    <h3><a href="./movie-773.html">变脸英雄</a></h3>
+    <p>一名潜入犯罪组织的特工使用高科技变脸术，却发现自己替换的身份竟是组织的创始人。</p>
+    <div class="tag-row"><span>动作</span><span>科幻</span><span>悬疑</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-1024.html" aria-label="关键奇迹">
+    <img class="poster" src="./124.jpg" alt="关键奇迹" loading="lazy">
+    <span class="poster-badge">2028</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国大陆 · 电影</div>
+    <h3><a href="./movie-1024.html">关键奇迹</a></h3>
+    <p>一场量子实验爆炸后，全世界只有一个人记得“昨天”，其他人都被困在了永恒的“今天”。</p>
+    <div class="tag-row"><span>科幻</span><span>冒险</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-1043.html" aria-label="潜行者之眼">
+    <img class="poster" src="./143.jpg" alt="潜行者之眼" loading="lazy">
+    <span class="poster-badge">2028</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">俄罗斯 · 电影</div>
+    <h3><a href="./movie-1043.html">潜行者之眼</a></h3>
+    <p>三十年后，新“潜行者”进入神秘区域，不是为了找房间，而是为了找回死在里面的父亲的记忆芯片。</p>
+    <div class="tag-row"><span>科幻</span><span>惊悚</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-1167.html" aria-label="最后一班地车">
+    <img class="poster" src="./117.jpg" alt="最后一班地车" loading="lazy">
+    <span class="poster-badge">2028</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国台湾 · 电影</div>
+    <h3><a href="./movie-1167.html">最后一班地车</a></h3>
+    <p>加班族搭上最后一班捷运，却发现车厢里的乘客都是死人，而且车正在开往坟墓。</p>
+    <div class="tag-row"><span>惊悚</span><span>奇幻</span><span>都市传说</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-1798.html" aria-label="以父亲的名义">
+    <img class="poster" src="./148.jpg" alt="以父亲的名义" loading="lazy">
+    <span class="poster-badge">2028</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">英国 / 爱尔兰 · 电影</div>
+    <h3><a href="./movie-1798.html">以父亲的名义</a></h3>
+    <p>儿子为被误判死刑的父亲翻案，却挖出了自己不愿面对的家族秘密。</p>
+    <div class="tag-row"><span>剧情</span><span>犯罪</span><span>传记</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-19.html" aria-label="白魔鬼">
+    <img class="poster" src="./19.jpg" alt="白魔鬼" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">美国 / 墨西哥 · 电影</div>
+    <h3><a href="./movie-19.html">白魔鬼</a></h3>
+    <p>七名旅行者在墨西哥沙漠中遇到一个自称“白魔鬼”的男人，他说：吃了我的粉，你就能看见上帝。</p>
+    <div class="tag-row"><span>恐怖</span><span>心理</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-32.html" aria-label="闪亮女孩">
+    <img class="poster" src="./32.jpg" alt="闪亮女孩" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">韩国 · 电影</div>
+    <h3><a href="./movie-32.html">闪亮女孩</a></h3>
+    <p>一档国民选秀节目的冠军被发现在后台惨死，所有“闪亮女孩”都是嫌疑人，但她们都有一个共同的秘密。</p>
+    <div class="tag-row"><span>惊悚</span><span>剧情</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-75.html" aria-label="大明按察使">
+    <img class="poster" src="./75.jpg" alt="大明按察使" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国大陆 · 剧集</div>
+    <h3><a href="./movie-75.html">大明按察使</a></h3>
+    <p>大明按察使周新被锦衣卫诬陷处死，临刑前他对监斩官说：“我死之后，你会收到一封来自‘我’的密信，那时你就知道谁才是真的该死。”</p>
+    <div class="tag-row"><span>历史</span><span>悬疑</span><span>犯罪</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-231.html" aria-label="错位剧场版">
+    <img class="poster" src="./81.jpg" alt="错位剧场版" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">日本 · 电影（动画）</div>
+    <h3><a href="./movie-231.html">错位剧场版</a></h3>
+    <p>一座剧场的七名观众发现，台上的演员和他们长得一模一样，而且正在演他们明天的生活。</p>
+    <div class="tag-row"><span>悬疑</span><span>科幻</span><span>烧脑</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-371.html" aria-label="继承杯">
+    <img class="poster" src="./71.jpg" alt="继承杯" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国大陆 · 电影</div>
+    <h3><a href="./movie-371.html">继承杯</a></h3>
+    <p>曾经的拉力车王被儿子骗去参加一场“民间卡丁车赛”，而比赛的奖杯是儿子自己用3D打印做的。</p>
+    <div class="tag-row"><span>喜剧</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-449.html" aria-label="冰山沉舟">
+    <img class="poster" src="./149.jpg" alt="冰山沉舟" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">英国 · 电视剧</div>
+    <h3><a href="./movie-449.html">冰山沉舟</a></h3>
+    <p>南极科考站七人相继失踪，监控最后拍到的是他们在冰面上挖自己的棺材。</p>
+    <div class="tag-row"><span>悬疑</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-512.html" aria-label="我的心跳你做主">
+    <img class="poster" src="./62.jpg" alt="我的心跳你做主" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国大陆 · 电影</div>
+    <h3><a href="./movie-512.html">我的心跳你做主</a></h3>
+    <p>爱情不再是心动，而是被代码精确操控的心跳频率。</p>
+    <div class="tag-row"><span>科幻爱情</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-528.html" aria-label="五十公里桃花坞5">
+    <img class="poster" src="./78.jpg" alt="五十公里桃花坞5" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国大陆 · 综艺</div>
+    <h3><a href="./movie-528.html">五十公里桃花坞5</a></h3>
+    <p>十五位明星在海拔四千米的藏区桃花坞，尝试用15天重建一个理想村落。</p>
+    <div class="tag-row"><span>真人秀</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-687.html" aria-label="诅咒船长">
+    <img class="poster" src="./87.jpg" alt="诅咒船长" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">西班牙 / 墨西哥 · 电影</div>
+    <h3><a href="./movie-687.html">诅咒船长</a></h3>
+    <p>他发现自己是十六世纪奴隶船的船长转世，而那艘沉船每十年就会浮上水面索命。</p>
+    <div class="tag-row"><span>恐怖</span><span>冒险</span><span>超自然</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-695.html" aria-label="告别单身">
+    <img class="poster" src="./95.jpg" alt="告别单身" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">中国大陆 · 电影</div>
+    <h3><a href="./movie-695.html">告别单身</a></h3>
+    <p>为了应付催婚，她和闺蜜策划了一场假婚礼，结果来了三百个真宾客。</p>
+    <div class="tag-row"><span>喜剧</span><span>爱情</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-742.html" aria-label="犯罪家谱">
+    <img class="poster" src="./142.jpg" alt="犯罪家谱" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">韩国 · 剧集</div>
+    <h3><a href="./movie-742.html">犯罪家谱</a></h3>
+    <p>家族聚餐就像开案件分析会，因为全家人都有反社会人格。</p>
+    <div class="tag-row"><span>犯罪</span><span>悬疑</span><span>家庭</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="./movie-770.html" aria-label="初代吸血鬼第五季">
+    <img class="poster" src="./20.jpg" alt="初代吸血鬼第五季" loading="lazy">
+    <span class="poster-badge">2027</span>
+  </a>
+  <div class="movie-card-body">
+    <div class="movie-card-meta">美国 · 剧集</div>
+    <h3><a href="./movie-770.html">初代吸血鬼第五季</a></h3>
+    <p>克劳斯被古老诅咒困于自己体内，家族必须在七日内将他从灵魂监狱中救出。</p>
+    <div class="tag-row"><span>奇幻</span><span>剧情</span><span>恐怖</span></div>
+  </div>
+</article></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="site-container footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="./index.html" aria-label="日韩电视剧大全">
+        <span class="logo-mark">▶</span>
+        <span class="logo-text">日韩电视剧大全</span>
+      </a>
+      <p>日韩电视剧大全提供最新最全的日韩剧、欧美剧、国产剧在线观看服务。高清画质，流畅播放，汇聚热门影视作品，包括爱情、悬疑、动作、喜剧等多种题材，为您打造优质的在线观影体验。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="./index.html">首页</a></li>
+        <li><a href="./categories.html">分类</a></li>
+        <li><a href="./ranking.html">热播榜</a></li>
+        <li><a href="./search.html">搜索</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>片库分类</h3>
+      <ul><li><a href="./category-01.html">日韩热播</a></li>
+<li><a href="./category-02.html">欧美剧集</a></li>
+<li><a href="./category-03.html">国产佳作</a></li>
+<li><a href="./category-04.html">爱情喜剧</a></li>
+<li><a href="./category-05.html">悬疑犯罪</a></li>
+<li><a href="./category-06.html">动作冒险</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 日韩电视剧大全</div>
+</footer>
+<script src="./assets/app.js"></script>
+<script src="./assets/search-data.js"></script>
+<script src="./assets/search.js"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
